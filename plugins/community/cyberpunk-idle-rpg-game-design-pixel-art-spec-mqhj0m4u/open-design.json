@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "cyberpunk-idle-rpg-game-design-pixel-art-spec-mqhj0m4u",
+  "title": "Cyberpunk Idle RPG — Game Design & Pixel Art Spec",
+  "version": "0.1.0",
+  "description": "**Working Title:** `NEON DRIFT` (or `TASKBAR RUNNER`, `SYSTEM SHOCK: IDLE`, `CHROME DREAMS`) **Inspiration:** TBH Task Bar Hero — compact taskbar idle RPG, auto-battler, class/skill/item mixing, cube system, 500+ items, ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "candidateId": "34e75710-3aee-4491-8f27-4e04663f46b6",
+  "projectId": "772387d7-f08a-4581-b9d1-1c9551bda623",
+  "runId": "84850380-cc94-4933-bc49-c49f04ee9540",
+  "conversationId": "b55b3967-950b-4d84-b3ae-2d9d1639be65",
+  "provenance": {
+    "summary": "Detected from CYBERPUNK_IDLE_RPG_DESIGN.md, CYBERPUNK_SNES_PALETTE.md after a successful run.",
+    "detectedAt": 1781667799804
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "CYBERPUNK_IDLE_RPG_DESIGN.md",
+      "label": "CYBERPUNK_IDLE_RPG_DESIGN.md",
+      "size": 16809,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "CYBERPUNK_SNES_PALETTE.md",
+      "label": "CYBERPUNK_SNES_PALETTE.md",
+      "size": 4173,
+      "copied": true
+    }
+  ]
+}
